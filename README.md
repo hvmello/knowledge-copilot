@@ -1,7 +1,6 @@
 # knowledge-copilot
-Teams waste time searching through scattered internal documents. `knowledge-copilot` will let them ask questions in plain language and get answers that cite their sources, using retrieval-augmented generation (RAG).
 
-In planning. Nothing to run yet; `v0.1` is next.
+Teams waste time searching through scattered internal documents. `knowledge-copilot` will let them ask questions in plain language and get answers that cite their sources, using retrieval-augmented generation (RAG).
 
 ## Roadmap
 
